@@ -1,0 +1,474 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f6f9;
+  color: #222;
+}
+
+.page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.card {
+  background: white;
+  width: 100%;
+  max-width: 800px;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.large-card {
+  max-width: 1000px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 8px;
+  color: #202a44;
+}
+
+.subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 30px;
+}
+
+
+/* Student Details */
+
+.student-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.detail-box {
+  background: #f7f8fb;
+  padding: 18px;
+  border-radius: 10px;
+  border-left: 4px solid #4357ad;
+}
+
+.detail-box.full {
+  grid-column: 1 / 3;
+}
+
+.detail-box label {
+  font-size: 13px;
+  color: #777;
+  display: block;
+  margin-bottom: 7px;
+}
+
+.detail-box p {
+  font-weight: bold;
+  color: #222;
+}
+
+
+/* Form */
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus,
+select:focus {
+  border-color: #4357ad;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 30px 0;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #202a44;
+}
+
+
+/* Buttons */
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 13px 22px;
+  font-size: 15px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.primary-btn {
+  background: #4357ad;
+  color: white;
+  width: 100%;
+  margin-top: 25px;
+}
+
+.primary-btn:hover {
+  background: #33458f;
+}
+
+.add-btn {
+  background: #198754;
+  color: white;
+  margin-top: 5px;
+}
+
+.add-btn:hover {
+  background: #146c43;
+}
+
+.secondary-btn {
+  background: #e9ecf5;
+  color: #202a44;
+  margin-top: 20px;
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: white;
+  padding: 8px 12px;
+  font-size: 13px;
+}
+
+
+/* Subject Preview */
+
+.subjects-section {
+  margin-top: 35px;
+}
+
+.subject-preview {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.5fr auto;
+  align-items: center;
+  gap: 15px;
+  background: #f7f8fb;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.subject-preview p {
+  margin-top: 5px;
+  color: #555;
+}
+
+.subject-preview span {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+
+/* Saved Semester */
+
+.saved-section {
+  margin-top: 35px;
+}
+
+.saved-semester {
+  display: flex;
+  justify-content: space-between;
+  background: #eef1ff;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+
+/* Marksheet */
+
+.marksheet-page {
+  min-height: 100vh;
+  background: #eef0f4;
+  padding: 40px 20px;
+}
+
+.marksheet {
+  max-width: 1200px;
+  margin: auto;
+  background: white;
+  padding: 40px;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+}
+
+.marksheet-header {
+  text-align: center;
+  border-bottom: 3px solid #202a44;
+  padding-bottom: 20px;
+}
+
+.marksheet-header h1 {
+  font-size: 30px;
+}
+
+.marksheet-header p {
+  margin-top: 7px;
+  color: #555;
+}
+
+
+/* Student Information */
+
+.student-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 25px 0;
+  padding: 20px;
+  background: #f7f8fb;
+}
+
+.student-info div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.student-info strong {
+  font-size: 13px;
+  color: #777;
+}
+
+.student-info span {
+  font-weight: bold;
+}
+
+
+/* Semester */
+
+.semester-selector {
+  width: 300px;
+  margin: 25px 0;
+}
+
+.semester-selector label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.semester-title {
+  text-align: center;
+  margin-top: 30px;
+}
+
+
+/* Table */
+
+.table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th {
+  background: #202a44;
+  color: white;
+  padding: 13px 8px;
+  font-size: 13px;
+}
+
+td {
+  padding: 12px 8px;
+  text-align: center;
+  border-bottom: 1px solid #ddd;
+  font-size: 14px;
+}
+
+tr:nth-child(even) {
+  background: #f8f9fa;
+}
+
+.pass {
+  color: #198754;
+  font-weight: bold;
+}
+
+.fail {
+  color: #dc3545;
+  font-weight: bold;
+}
+
+
+/* Result Summary */
+
+.result-summary {
+  margin-top: 40px;
+  border-top: 2px solid #ddd;
+  padding-top: 25px;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.summary-box {
+  background: #f7f8fb;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.summary-box span {
+  display: block;
+  color: #777;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.summary-box strong {
+  font-size: 22px;
+  color: #202a44;
+}
+
+.overall-pass {
+  background: #d1e7dd;
+}
+
+.overall-pass strong {
+  color: #198754;
+}
+
+.overall-fail {
+  background: #f8d7da;
+}
+
+.overall-fail strong {
+  color: #dc3545;
+}
+
+
+/* Bottom buttons */
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.action-buttons button {
+  width: 50%;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .card {
+    padding: 25px;
+  }
+
+  .student-details {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-box.full {
+    grid-column: auto;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .subject-preview {
+    grid-template-columns: 1fr;
+  }
+
+  .student-info {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .action-buttons button {
+    width: 100%;
+  }
+
+  .marksheet {
+    padding: 20px;
+  }
+}
+
+
+/* Printing */
+
+@media print {
+
+  body {
+    background: white;
+  }
+
+  .marksheet-page {
+    padding: 0;
+    background: white;
+  }
+
+  .marksheet {
+    box-shadow: none;
+    max-width: 100%;
+  }
+
+  .action-buttons,
+  .semester-selector {
+    display: none;
+  }
+
+  table {
+    font-size: 11px;
+  }
+
+  .summary-box {
+    break-inside: avoid;
+  }
+}
